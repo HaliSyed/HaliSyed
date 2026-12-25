@@ -1,7 +1,5 @@
 ![Syed Haider Ali](banner.svg)
 
-<img src="https://github.com/HaliSyed.png?size=240" alt="Syed Haider Ali" width="130" align="right">
-
 ### Hi, I'm Syed Haider Ali
 
 **AI & Technology Strategy Leader · Fractional CTO · Enterprise & AI Architect**
