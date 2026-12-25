@@ -31,6 +31,10 @@ Protocols are frozen with a DOI before any test run, every number is traced to a
 
 Research interests: AI/ML for healthcare, medical AI, predictive analytics and longevity.
 
+#### Open source
+
+**Log and security analytics.** [LogsAnalytics](https://github.com/HaliSyed/LogsAnalytics): built on Salesforce LogAI. Log parsing, clustering and anomaly detection in one workspace, Linux and Windows event-log analysis with detections mapped to MITRE ATT&CK, SIEM-ready export, and Teltonika / Ruptela vehicle telemetry decoding.
+
 #### Products at Aitropolis
 - **TrustedPoF**: proof-of-funds verification, launched in the UAE.
 - **TrustSIEM**: security information and event management.
